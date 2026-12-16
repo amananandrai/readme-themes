@@ -7,6 +7,7 @@ A collection of GitHub profile README themes. Each theme lives in its own folder
 | Theme | Preview | Description |
 | --- | --- | --- |
 | [Doomsday](themes/doomsday/README.md) | <img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/banner.svg" width="320" alt="Doomsday theme banner"> | Dark, neon-green hero banner with animated hero art, section headers, tech-stack icons, project cards and stats. |
+| [Arcane Academy](themes/arcane-academy/README.md) | <img src="themes/arcane-academy/assets/banner.svg" width="320" alt="Arcane Academy theme banner"> | Candlelit wizarding-school look: midnight sky, floating candles, castle silhouettes, gold serif lettering and spell-themed section names. |
 
 ## How to use a theme
 
