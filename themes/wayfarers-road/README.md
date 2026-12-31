@@ -1,0 +1,172 @@
+<div align="center">
+
+<img src="assets/banner.svg" alt="Aman Anand Rai: journeying through Machine Learning, Generative AI, Agentic Systems" width="100%" />
+
+*Walking the long road of Machine Learning &amp; Generative AI, one step at a time.*
+
+<a href="https://github.com/amananandrai"><img src="https://img.shields.io/github/followers/amananandrai?logo=github&style=for-the-badge&color=e0b45c&labelColor=1c1a14" alt="GitHub followers" /></a>
+<a href="https://dev.to/amananandrai"><img src="https://img.shields.io/badge/DEV.to-%40amananandrai-5b7a3a?logo=dev.to&logoColor=white&style=for-the-badge&labelColor=1c1a14" alt="DEV.to" /></a>
+<a href="https://leetcode.com/aman_rai/"><img src="https://img.shields.io/badge/LeetCode-aman__rai-a4562a?logo=leetcode&logoColor=white&style=for-the-badge&labelColor=1c1a14" alt="LeetCode" /></a>
+
+</div>
+
+<div align="center"><img src="assets/divider.svg" alt="" width="100%" /></div>
+
+## 🧭 The traveller
+
+| | |
+| --- | --- |
+| 🧭 **Travelling towards** | Machine Learning and Generative AI |
+| 🤝 **Seeking companions for** | Agentic AI projects, so reach out if you&#39;re building one |
+| 🗺️ **Asking the way to** | Help and recommendations on new Gen AI tools |
+
+<div align="center"><img src="assets/divider.svg" alt="" width="100%" /></div>
+
+## ⚒️ Tools of the journey
+
+<table>
+<tr>
+<td><b>Tongues</b><br><sub>Languages</sub></td>
+<td>
+<a href="https://www.python.org/"><img src="assets/tech/1-python.svg" width="48" height="48" alt="Python" title="Python" /></a>
+<a href="https://www.typescriptlang.org/"><img src="assets/tech/1-typescript.svg" width="48" height="48" alt="TypeScript" title="TypeScript" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/tech/1-javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript" /></a>
+</td>
+</tr>
+<tr>
+<td><b>Lore</b><br><sub>ML / AI</sub></td>
+<td>
+<a href="https://pytorch.org/"><img src="assets/tech/2-pytorch.svg" width="48" height="48" alt="PyTorch" title="PyTorch" /></a>
+<a href="https://www.tensorflow.org/"><img src="assets/tech/2-tensorflow.svg" width="48" height="48" alt="TensorFlow" title="TensorFlow" /></a>
+</td>
+</tr>
+<tr>
+<td><b>Roads</b><br><sub>Web</sub></td>
+<td>
+<a href="https://nodejs.org/en/"><img src="assets/tech/3-nodedotjs.svg" width="48" height="48" alt="Node.js" title="Node.js" /></a>
+<a href="https://tailwindcss.com/"><img src="assets/tech/3-tailwindcss.svg" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS" /></a>
+</td>
+</tr>
+<tr>
+<td><b>Storehouses</b><br><sub>Databases</sub></td>
+<td>
+<a href="https://www.mongodb.com/"><img src="assets/tech/4-mongodb.svg" width="48" height="48" alt="MongoDB" title="MongoDB" /></a>
+<a href="https://www.mysql.com/"><img src="assets/tech/4-mysql.svg" width="48" height="48" alt="MySQL" title="MySQL" /></a>
+<a href="https://www.postgresql.org/"><img src="assets/tech/4-postgresql.svg" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" /></a>
+</td>
+</tr>
+<tr>
+<td><b>The forge</b><br><sub>Tools &amp; Cloud</sub></td>
+<td>
+<a href="https://git-scm.com/"><img src="assets/tech/5-git.svg" width="48" height="48" alt="Git" title="Git" /></a>
+<a href="https://www.docker.com/"><img src="assets/tech/5-docker.svg" width="48" height="48" alt="Docker" title="Docker" /></a>
+<a href="https://cloud.google.com/"><img src="assets/tech/5-googlecloud.svg" width="48" height="48" alt="Google Cloud" title="Google Cloud" /></a>
+<a href="https://www.linux.org"><img src="assets/tech/5-linux.svg" width="48" height="48" alt="Linux" title="Linux" /></a>
+<a href="https://code.visualstudio.com/"><img src="assets/tech/5-visualstudiocode.svg" width="48" height="48" alt="VS Code" title="VS Code" /></a>
+</td>
+</tr>
+</table>
+
+<div align="center"><img src="assets/divider.svg" alt="" width="100%" /></div>
+
+## 🏔️ Great deeds
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://system-design-explainer.vercel.app/"><img src="assets/system-design-explainer.png" alt="System Design Explainer preview" width="100%" /></a>
+<h3><a href="https://github.com/amananandrai/system-design-explainer">System Design Explainer</a> · <a href="https://system-design-explainer.vercel.app/">Live</a></h3>
+<p>Interactive explainer of how YouTube, Uber, Amazon and 30+ systems are built, with architectures switchable between AWS, GCP, Azure and open source.</p>
+<img src="https://badgen.net/github/stars/amananandrai/system-design-explainer?icon=github&color=e0b45c&labelColor=1c1a14" alt="Stars" />
+<img src="https://img.shields.io/badge/TypeScript-1c1a14?style=flat-square&logo=typescript&logoColor=e0b45c" alt="TypeScript" />
+</td>
+<td width="50%" valign="top">
+<a href="https://monuments-of-india-nu.vercel.app"><img src="assets/monuments-of-india.png" alt="Monuments of India preview" width="100%" /></a>
+<h3><a href="https://github.com/amananandrai/monuments-of-india">Monuments of India</a> · <a href="https://monuments-of-india-nu.vercel.app">Live</a></h3>
+<p>250 landmarks modelled in 3D, almost all at their real proportions. Pick one on the map or from the list, then drag to walk around it.</p>
+<img src="https://badgen.net/github/stars/amananandrai/monuments-of-india?icon=github&color=e0b45c&labelColor=1c1a14" alt="Stars" />
+<img src="https://img.shields.io/badge/three.js-1c1a14?style=flat-square&logo=threedotjs&logoColor=e0b45c" alt="three.js" />
+<img src="https://img.shields.io/badge/JavaScript-1c1a14?style=flat-square&logo=javascript&logoColor=e0b45c" alt="JavaScript" />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://document-editor-react-tiptap.vercel.app/"><img src="assets/document-editor.png" alt="Docuedit Pro preview" width="100%" /></a>
+<h3><a href="https://github.com/amananandrai/document-editor-with-tiptap">Docuedit Pro</a> · <a href="https://document-editor-react-tiptap.vercel.app/">Live</a></h3>
+<p>A free browser-based document editor built around real pages: headers, footers, page numbers, equations and multilevel lists, with what you see matching the PDF.</p>
+<img src="https://badgen.net/github/stars/amananandrai/document-editor-with-tiptap?icon=github&color=e0b45c&labelColor=1c1a14" alt="Stars" />
+<img src="https://img.shields.io/badge/React-1c1a14?style=flat-square&logo=react&logoColor=e0b45c" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-1c1a14?style=flat-square&logo=typescript&logoColor=e0b45c" alt="TypeScript" />
+</td>
+<td width="50%" valign="top">
+<a href="https://llm-explained-lovat.vercel.app/"><img src="assets/llm-explained.png" alt="LLM Explained preview" width="100%" /></a>
+<h3><a href="https://github.com/amananandrai/llm-explained">LLM Explained</a> · <a href="https://llm-explained-lovat.vercel.app/">Live</a></h3>
+<p>See how a language model works, one picture at a time: 42 interactive modules across 7 parts, from the maths primer to attention and production agents.</p>
+<img src="https://badgen.net/github/stars/amananandrai/llm-explained?icon=github&color=e0b45c&labelColor=1c1a14" alt="Stars" />
+<img src="https://img.shields.io/badge/JavaScript-1c1a14?style=flat-square&logo=javascript&logoColor=e0b45c" alt="JavaScript" />
+</td>
+</tr>
+</table>
+
+➡️ [See every road travelled](https://github.com/amananandrai?tab=repositories)
+
+<div align="center"><img src="assets/divider.svg" alt="" width="100%" /></div>
+
+## 📜 Tales from the road
+
+I write about ML and AI on [DEV](https://dev.to/amananandrai):
+
+<!-- BLOG-POST-LIST:START -->
+- [Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions](https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl)
+- [Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree](https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g)
+- [Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots](https://dev.to/amananandrai/software-factories-explained-from-hitachi-in-1969-to-grok-bot-and-dots-22c8)
+- [5 Open-Source Alternatives to OpenAI Skydive, and What Each One Is Good At](https://dev.to/amananandrai/5-open-source-alternatives-to-openai-skydive-and-what-each-one-is-good-at-1gnh)
+- [AI in 2027: Efficiency, Guardrails, and the Post-Chatbot Era](https://dev.to/amananandrai/ai-in-2027-efficiency-guardrails-and-the-post-chatbot-era-4l19)
+<!-- BLOG-POST-LIST:END -->
+
+➡️ [More tales on my DEV profile](https://dev.to/amananandrai)
+
+<div align="center"><img src="assets/divider.svg" alt="" width="100%" /></div>
+
+## 🔥 By the campfire
+
+<div align="center">
+
+<a href="https://github.com/amananandrai"><img height="170" src="https://my-github-readme-stats-sage.vercel.app/api?username=amananandrai&show_icons=true&bg_color=1c1a14&amp;title_color=e0b45c&amp;text_color=ecdcb4&amp;icon_color=e08a3c&amp;border_color=5a4526" alt="GitHub stats" /></a>
+<a href="https://github.com/amananandrai"><img height="170" src="https://my-github-readme-stats-sage.vercel.app/api/top-langs/?username=amananandrai&layout=compact&bg_color=1c1a14&amp;title_color=e0b45c&amp;text_color=ecdcb4&amp;icon_color=e08a3c&amp;border_color=5a4526" alt="Top languages" /></a>
+
+</div>
+
+### 🏹 Trials of skill
+
+<div align="center">
+
+<a href="https://leetcode.com/aman_rai/"><img src="https://leetcard.jacoblin.cool/aman_rai?theme=dark&font=Almendra&ext=contest" alt="LeetCode stats" /></a>
+
+<img src="https://hackerrank-stats.vercel.app/api?username=aman_rai" alt="HackerRank stats" />
+
+</div>
+
+### 🍻 Tavern companions
+
+<div align="center">
+
+<a href="https://stackoverflow.com/users/5582833"><img src="https://img.shields.io/stackexchange/stackoverflow/r/5582833?label=Stack%20Overflow&logo=stack-overflow&style=for-the-badge&color=5b7a3a&labelColor=1c1a14" alt="Stack Overflow" /></a>
+<a href="https://datascience.stackexchange.com/users/84566"><img src="https://img.shields.io/stackexchange/datascience/r/84566?label=Data%20Science&logo=stack-exchange&style=for-the-badge&color=5b7a3a&labelColor=1c1a14" alt="Data Science" /></a>
+<a href="https://scifi.stackexchange.com/users/96769"><img src="https://img.shields.io/stackexchange/scifi/r/96769?label=Sci-Fi&logo=stack-exchange&style=for-the-badge&color=5b7a3a&labelColor=1c1a14" alt="Sci-Fi" /></a>
+<a href="https://movies.stackexchange.com/users/60982"><img src="https://img.shields.io/stackexchange/movies/r/60982?label=Movies&logo=stack-exchange&style=for-the-badge&color=5b7a3a&labelColor=1c1a14" alt="Movies" /></a>
+<a href="https://hinduism.stackexchange.com/users/13148"><img src="https://img.shields.io/stackexchange/hinduism/r/13148?label=Hinduism&logo=stack-exchange&style=for-the-badge&color=5b7a3a&labelColor=1c1a14" alt="Hinduism" /></a>
+
+</div>
+
+<div align="center"><img src="assets/divider.svg" alt="" width="100%" /></div>
+
+## 🛡️ Heirlooms
+
+<div align="center">
+
+<a href="https://holopin.io/@amananandrai"><img src="https://holopin.me/amananandrai" alt="Holopin badges" /></a>
+
+</div>
+
+<div align="center"><img src="assets/footer.svg" alt="Thanks for visiting. May your road be long and your builds be short." width="100%" /></div>

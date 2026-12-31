@@ -46,8 +46,8 @@ class Build(unittest.TestCase):
                 self.check_files(r)
                 self.assertNotIn("## ", r)
 
-    def test_both_themes_are_available(self):
-        self.assertEqual(b.themes(), ["arcane-academy", "doomsday"])
+    def test_all_themes_are_available(self):
+        self.assertEqual(b.themes(), ["arcane-academy", "doomsday", "primeval-valley", "wayfarers-road"])
 
     def test_rebuild_is_stable_and_backs_up_once(self):
         (self.root / "README.md").write_text("mine", "utf-8")

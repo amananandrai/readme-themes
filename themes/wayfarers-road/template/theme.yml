@@ -1,0 +1,30 @@
+# Design settings for this theme. People using the theme never edit this file.
+name: Wayfarer's Road
+colors: {accent: e0b45c, accent2: 5b7a3a, bronze: a4562a, parchment: ecdcb4, background: 1c1a14, icon: e08a3c, border: 5a4526}
+
+banner:
+  label: "{name}: journeying through {subtitle}"
+  title: {fonts: [almendra-latin-700-normal.woff2, almendra-latin-ext-700-normal.woff2], size: 64, min_size: 28, max_width: 580, x: 632, y: 92, tracking: 3, uppercase: false}
+  subtitle:
+    fonts: [eb-garamond-latin-700-italic.woff2, eb-garamond-latin-ext-700-italic.woff2]
+    intro: {text: Journeying through, size: 23, y: 146, tracking: 0.6}
+    items: {size: 26, min_size: 15, max_width: 580, y: 177, tracking: 0.3}
+    x: 632
+
+tech_names:
+  languages: Tongues
+  ml / ai: Lore
+  web: Roads
+  databases: Storehouses
+  tools & cloud: The forge
+tech_palettes:
+  - ["#fff0c0", "#e0b45c", "#96682a"]
+  - ["#e4f0c4", "#a3bf6a", "#55702f"]
+  - ["#ffd9b0", "#e08a3c", "#96421a"]
+  - ["#dcecee", "#8fb4b8", "#456c74"]
+  - ["#fffaea", "#ecdcb4", "#a89262"]
+about_labels:
+  learning: "🧭 **Travelling towards**"
+  collaborating: "🤝 **Seeking companions for**"
+  looking_for: "🗺️ **Asking the way to**"
+  contact: "🐎 **Send a rider to**"

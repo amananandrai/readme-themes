@@ -1,0 +1,30 @@
+# Design settings for this theme. People using the theme never edit this file.
+name: Primeval Valley
+colors: {accent: f0a63a, accent2: 2f7a5c, bronze: c4502a, parchment: ece2c6, background: 0f2320, icon: 8fc46a, border: 2f5a48}
+
+banner:
+  label: "{name}: exploring {subtitle}"
+  title: {fonts: [saira-stencil-one-latin-400-normal.woff2, saira-stencil-one-latin-ext-400-normal.woff2], size: 56, min_size: 25, max_width: 550, x: 632, y: 94, tracking: 3, uppercase: true}
+  subtitle:
+    fonts: [courier-prime-latin-700-normal.woff2, courier-prime-latin-ext-700-normal.woff2]
+    intro: {text: Exploring, size: 20, y: 147, tracking: 0.5}
+    items: {size: 22, min_size: 14, max_width: 560, y: 175, tracking: 0}
+    x: 632
+
+tech_names:
+  languages: Calls of the wild
+  ml / ai: Specimen lab
+  web: Trail network
+  databases: Fossil beds
+  tools & cloud: Survival gear
+tech_palettes:
+  - ["#ffe9b4", "#f0a63a", "#a65e14"]
+  - ["#e2f7c4", "#8fc46a", "#3f7a34"]
+  - ["#ffd2bc", "#ee7444", "#9c3216"]
+  - ["#d2f5ee", "#62c2ae", "#23766a"]
+  - ["#fffaea", "#ece2c6", "#a59a76"]
+about_labels:
+  learning: "🔬 **Studying**"
+  collaborating: "🥾 **Forming an expedition for**"
+  looking_for: "🔦 **Searching for**"
+  contact: "📻 **Radio me at**"

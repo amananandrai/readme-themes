@@ -1,0 +1,171 @@
+{% macro divider() %}<div align="center"><img src="{{ assets }}/divider.svg" alt="" width="100%" /></div>{% endmacro -%}
+{% macro badge(url, left, right, color, logo, logo_color, alt) %}<a href="{{ url }}"><img src="https://img.shields.io/badge/{{ left|shield }}-{{ right|shield }}-{{ color }}?logo={{ logo }}&logoColor={{ logo_color }}&style=for-the-badge&labelColor={{ c.background }}" alt="{{ alt }}" /></a>{% endmacro -%}
+<div align="center">
+
+<img src="{{ assets }}/banner.svg" alt="{{ banner_label }}" width="100%" />
+
+{% if hero %}
+<img src="{{ hero.image }}" alt="{{ hero.alt }}" width="720" />
+
+{% endif %}
+{% if p.tagline %}
+*{{ p.tagline }}*
+
+{% endif %}
+<a href="https://github.com/{{ user }}"><img src="https://img.shields.io/github/followers/{{ user }}?logo=github&style=for-the-badge&color={{ c.accent }}&labelColor={{ c.background }}" alt="GitHub followers" /></a>
+{% if links.website %}
+{{ badge(links.website, 'Website', 'Visit', c.accent, 'googlechrome', 'white', 'Website') }}
+{% endif %}
+{% if links.linkedin %}
+{{ badge('https://www.linkedin.com/in/' ~ links.linkedin, 'LinkedIn', links.linkedin, c.accent2, 'linkedin', 'white', 'LinkedIn') }}
+{% endif %}
+{% if links.devto %}
+{{ badge('https://dev.to/' ~ links.devto, 'DEV.to', '@' ~ links.devto, c.accent2, 'dev.to', 'white', 'DEV.to') }}
+{% endif %}
+{% if links.leetcode %}
+{{ badge('https://leetcode.com/' ~ links.leetcode ~ '/', 'LeetCode', links.leetcode, c.bronze, 'leetcode', 'white', 'LeetCode') }}
+{% endif %}
+{% if links.email %}
+{{ badge('mailto:' ~ links.email, 'Send a rider', 'Email', c.parchment, 'gmail', 'black', 'Email') }}
+{% endif %}
+
+</div>
+{% if about %}
+
+{{ divider() }}
+
+## 🧭 The traveller
+
+| | |
+| --- | --- |
+{% for label, text in about %}
+| {{ label|safe }} | {{ text }} |
+{% endfor %}
+{% endif %}
+{% if tech %}
+
+{{ divider() }}
+
+## ⚒️ Tools of the journey
+
+<table>
+{% for row in tech %}
+<tr>
+<td><b>{{ row.name }}</b>{% if row.sub %}<br><sub>{{ row.sub }}</sub>{% endif %}</td>
+<td>
+{% for i in row['items'] %}
+{% if i.url %}
+<a href="{{ i.url }}"><img src="{{ assets }}/tech/{{ i.file }}" width="48" height="48" alt="{{ i.title }}" title="{{ i.title }}" /></a>
+{% else %}
+<img src="{{ assets }}/tech/{{ i.file }}" width="48" height="48" alt="{{ i.title }}" title="{{ i.title }}" />
+{% endif %}
+{% endfor %}
+</td>
+</tr>
+{% endfor %}
+</table>
+{% endif %}
+{% if projects %}
+
+{{ divider() }}
+
+## 🏔️ Great deeds
+
+<table>
+{% for pair in projects|batch(2) %}
+<tr>
+{% for x in pair %}
+<td width="50%" valign="top">
+{% if x.image %}
+<a href="{{ x.live or x.link }}"><img src="{{ x.image }}" alt="{{ x.name }} preview" width="100%" /></a>
+{% endif %}
+<h3>{% if x.link %}<a href="{{ x.link }}">{{ x.name }}</a>{% else %}{{ x.name }}{% endif %}{% if x.live %} · <a href="{{ x.live }}">Live</a>{% endif %}</h3>
+{% if x.about %}
+<p>{{ x.about }}</p>
+{% endif %}
+{% if x.repo %}
+<img src="https://badgen.net/github/stars/{{ x.repo }}?icon=github&color={{ c.accent }}&labelColor={{ c.background }}" alt="Stars" />
+{% endif %}
+{% for t in x.tags %}
+<img src="https://img.shields.io/badge/{{ t.name|shield }}-{{ c.background }}?style=flat-square&logo={{ t.slug }}&logoColor={{ c.accent }}" alt="{{ t.name }}" />
+{% endfor %}
+</td>
+{% endfor %}
+</tr>
+{% endfor %}
+</table>
+
+➡️ [See every road travelled](https://github.com/{{ user }}?tab=repositories)
+{% endif %}
+{% if posts %}
+
+{{ divider() }}
+
+## 📜 Tales from the road
+
+{{ p.writing.intro or 'My latest posts on DEV:' }}
+
+<!-- BLOG-POST-LIST:START -->
+{{ posts|safe }}
+<!-- BLOG-POST-LIST:END -->
+
+➡️ [More tales on my DEV profile](https://dev.to/{{ p.writing.devto }})
+{% endif %}
+{% if stats_url or coding.leetcode or coding.hackerrank or communities %}
+
+{{ divider() }}
+
+## 🔥 By the campfire
+{% endif %}
+{% if stats_url %}
+{% set q = 'bg_color=' ~ c.background ~ '&title_color=' ~ c.accent ~ '&text_color=' ~ c.parchment ~ '&icon_color=' ~ c.icon ~ '&border_color=' ~ c.border %}
+
+<div align="center">
+
+<a href="https://github.com/{{ user }}"><img height="170" src="{{ stats_url }}/api?username={{ user }}&show_icons=true&{{ q }}" alt="GitHub stats" /></a>
+<a href="https://github.com/{{ user }}"><img height="170" src="{{ stats_url }}/api/top-langs/?username={{ user }}&layout=compact&{{ q }}" alt="Top languages" /></a>
+
+</div>
+{% endif %}
+{% if coding.leetcode or coding.hackerrank %}
+
+### 🏹 Trials of skill
+
+<div align="center">
+
+{% if coding.leetcode %}
+<a href="https://leetcode.com/{{ coding.leetcode }}/"><img src="https://leetcard.jacoblin.cool/{{ coding.leetcode }}?theme=dark&font=Almendra&ext=contest" alt="LeetCode stats" /></a>
+
+{% endif %}
+{% if coding.hackerrank %}
+<img src="https://hackerrank-stats.vercel.app/api?username={{ coding.hackerrank }}" alt="HackerRank stats" />
+{% endif %}
+
+</div>
+{% endif %}
+{% if communities %}
+
+### 🍻 Tavern companions
+
+<div align="center">
+
+{% for x in communities %}
+<a href="{{ x.url }}"><img src="https://img.shields.io/stackexchange/{{ x.site }}/r/{{ x.id }}?label={{ x.label|urlencode }}&logo={{ 'stack-overflow' if x.site == 'stackoverflow' else 'stack-exchange' }}&style=for-the-badge&color={{ c.accent2 }}&labelColor={{ c.background }}" alt="{{ x.label }}" /></a>
+{% endfor %}
+
+</div>
+{% endif %}
+{% if p.holopin %}
+
+{{ divider() }}
+
+## 🛡️ Heirlooms
+
+<div align="center">
+
+<a href="https://holopin.io/@{{ p.holopin }}"><img src="https://holopin.me/{{ p.holopin }}" alt="Holopin badges" /></a>
+
+</div>
+{% endif %}
+
+<div align="center"><img src="{{ assets }}/footer.svg" alt="Thanks for visiting. May your road be long and your builds be short." width="100%" /></div>

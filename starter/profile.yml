@@ -1,5 +1,5 @@
 # Your profile. Only "name" is required: delete any section you don't want.
-theme: arcane-academy     # or: doomsday
+theme: arcane-academy     # or: doomsday, wayfarers-road, primeval-valley
 name: Your Name
 subtitle: [Web Development, Open Source]      # shown under your name
 tagline: Learning something new every day.
