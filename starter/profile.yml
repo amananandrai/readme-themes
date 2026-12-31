@@ -10,7 +10,7 @@ links:            # usernames only, except website and email
   # linkedin: your-name
   # devto: your-name
   # leetcode: your-name
-  # email: you@example.com
+  email: amananandrai@gmail.com
 
 about:            # these four keys get themed labels; you can add your own too
   learning: Rust and distributed systems
