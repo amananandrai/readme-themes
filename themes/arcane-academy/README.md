@@ -76,14 +76,14 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://system-design-explainer.vercel.app/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/system-design-explainer.png" alt="System Design Explainer preview" width="100%" /></a>
+<a href="https://system-design-explainer.vercel.app/"><img src="assets/system-design-explainer.png" alt="System Design Explainer preview" width="100%" /></a>
 <h3><a href="https://github.com/amananandrai/system-design-explainer">System Design Explainer</a> · <a href="https://system-design-explainer.vercel.app/">Live</a></h3>
 <p>Interactive explainer of how YouTube, Uber, Amazon and 30+ systems are built, with architectures switchable between AWS, GCP, Azure and open source.</p>
 <img src="https://badgen.net/github/stars/amananandrai/system-design-explainer?icon=github&color=e8c36a&labelColor=0b0f26" alt="Stars" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
 </td>
 <td width="50%" valign="top">
-<a href="https://monuments-of-india-nu.vercel.app"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/monuments-of-india.png" alt="Monuments of India preview" width="100%" /></a>
+<a href="https://monuments-of-india-nu.vercel.app"><img src="assets/monuments-of-india.png" alt="Monuments of India preview" width="100%" /></a>
 <h3><a href="https://github.com/amananandrai/monuments-of-india">Monuments of India</a> · <a href="https://monuments-of-india-nu.vercel.app">Live</a></h3>
 <p>250 landmarks modelled in 3D, almost all at their real proportions. Pick one on the map or from the list, then drag to walk around it.</p>
 <img src="https://badgen.net/github/stars/amananandrai/monuments-of-india?icon=github&color=e8c36a&labelColor=0b0f26" alt="Stars" />
@@ -93,7 +93,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://document-editor-react-tiptap.vercel.app/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/document-editor.png" alt="Docuedit Pro preview" width="100%" /></a>
+<a href="https://document-editor-react-tiptap.vercel.app/"><img src="assets/document-editor.png" alt="Docuedit Pro preview" width="100%" /></a>
 <h3><a href="https://github.com/amananandrai/document-editor-with-tiptap">Docuedit Pro</a> · <a href="https://document-editor-react-tiptap.vercel.app/">Live</a></h3>
 <p>A free browser-based document editor built around real pages: headers, footers, page numbers, equations and multilevel lists, with what you see matching the PDF.</p>
 <img src="https://badgen.net/github/stars/amananandrai/document-editor-with-tiptap?icon=github&color=e8c36a&labelColor=0b0f26" alt="Stars" />
@@ -101,7 +101,7 @@
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
 </td>
 <td width="50%" valign="top">
-<a href="https://llm-explained-lovat.vercel.app/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/llm-explained.png" alt="LLM Explained preview" width="100%" /></a>
+<a href="https://llm-explained-lovat.vercel.app/"><img src="assets/llm-explained.png" alt="LLM Explained preview" width="100%" /></a>
 <h3><a href="https://github.com/amananandrai/llm-explained">LLM Explained</a> · <a href="https://llm-explained-lovat.vercel.app/">Live</a></h3>
 <p>See how a language model works, one picture at a time: 42 interactive modules across 7 parts, from the maths primer to attention and production agents.</p>
 <img src="https://badgen.net/github/stars/amananandrai/llm-explained?icon=github&color=e8c36a&labelColor=0b0f26" alt="Stars" />
