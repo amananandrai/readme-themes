@@ -1,0 +1,33 @@
+# Design settings for this theme. People using the theme never edit this file.
+name: Arcane Academy
+colors: {accent: e8c36a, accent2: 6d5bb8, bronze: a87a2c, parchment: efe3c6, background: 0b0f26, icon: b49cff, border: 3a2e6b}
+
+banner:
+  label: "{name}: apprentice of {subtitle}"
+  title: {fonts: [cinzel-latin-700-normal.woff2, cinzel-latin-ext-700-normal.woff2], size: 55, min_size: 24, max_width: 594, x: 632, y: 92, tracking: 5, uppercase: true}
+  subtitle:
+    fonts: [eb-garamond-latin-700-italic.woff2, eb-garamond-latin-ext-700-italic.woff2]
+    intro: {text: Apprentice of, size: 23, y: 146, tracking: 0.6}
+    items: {size: 26, min_size: 15, max_width: 592, y: 177, tracking: 0.3}
+    x: 632
+
+# Themed names for common tech groups. Any other group name is shown as written.
+tech_names:
+  languages: Incantations
+  ml / ai: Divination
+  web: Charms
+  databases: Vaults
+  tools & cloud: Enchanted tools
+# One [light, mid, dark] set per row, repeating if there are more rows.
+tech_palettes:
+  - ["#fff1c4", "#e8c36a", "#a87a2c"]
+  - ["#ece4ff", "#b3a0f0", "#6d5bb8"]
+  - ["#ffe2ad", "#f0a24a", "#a85a1e"]
+  - ["#e2ecff", "#8fb0ea", "#46629f"]
+  - ["#fffaea", "#efe3c6", "#b39b6c"]
+# Themed labels for the known "about" keys. Any other key is shown as written.
+about_labels:
+  learning: "🕯️ **Currently studying**"
+  collaborating: "🧙 **Seeking fellow casters**"
+  looking_for: "🔍 **In search of**"
+  contact: "🦉 **Send word to**"

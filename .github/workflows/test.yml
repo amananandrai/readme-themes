@@ -1,0 +1,22 @@
+name: Test
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use the starter settings
+        run: cp starter/profile.yml profile.yml
+      - name: Build with the Action itself
+        uses: ./
+        with:
+          commit: "false"
+      - name: Check the starter result
+        run: |
+          grep -q "Your Name" README.md
+          test -f assets/theme/tech/1-rust.svg
+          if grep -rl "<text" assets/theme/tech; then echo "A logo is missing"; exit 1; fi
+      - name: Run the tests
+        run: python -m unittest discover -s tests -v

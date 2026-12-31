@@ -1,0 +1,42 @@
+# Your profile. Only "name" is required: delete any section you don't want.
+theme: arcane-academy
+name: Your Name
+subtitle: [Web Development, Open Source]      # shown under your name
+tagline: Learning something new every day.
+
+links:            # usernames only, except website and email
+  # website: https://example.com
+  # linkedin: your-name
+  # devto: your-name
+  # leetcode: your-name
+  # email: you@example.com
+
+about:            # these four keys get themed labels; you can add your own too
+  learning: Rust and distributed systems
+  collaborating: Open-source developer tools
+  # looking_for: Feedback on my latest project
+  # contact: you@example.com
+
+tech:             # find icon names at https://simpleicons.org
+  Languages: [python, typescript, rust]
+  Web: [react, nodedotjs]
+  Tools & Cloud: [git, docker]
+
+# projects:
+#   - name: My Project
+#     repo: your-username/my-project
+#     live: https://example.com
+#     image: images/my-project.png     # a file in this repository
+#     about: One or two sentences on what it does.
+#     tags: [TypeScript, React]
+
+# writing: {devto: your-name, count: 5}
+
+# GitHub stats cards need your own copy of github-readme-stats:
+# https://github.com/anuraghazra/github-readme-stats
+# stats: {url: https://your-copy.vercel.app}
+
+# coding: {leetcode: your-name, hackerrank: your-name}
+# communities:
+#   - {site: stackoverflow, id: 12345, label: Stack Overflow}
+# holopin: your-name
