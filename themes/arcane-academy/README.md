@@ -30,41 +30,41 @@
 <tr>
 <td><b>Incantations</b><br><sub>Languages</sub></td>
 <td>
-<a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/python.svg" width="48" height="48" alt="Python" title="Python" /></a>
-<a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/typescript.svg" width="48" height="48" alt="TypeScript" title="TypeScript" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript" /></a>
+<a href="https://www.python.org/"><img src="assets/tech/python.svg" width="48" height="48" alt="Python" title="Python" /></a>
+<a href="https://www.typescriptlang.org/"><img src="assets/tech/typescript.svg" width="48" height="48" alt="TypeScript" title="TypeScript" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/tech/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript" /></a>
 </td>
 </tr>
 <tr>
 <td><b>Divination</b><br><sub>ML / AI</sub></td>
 <td>
-<a href="https://pytorch.org/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/pytorch.svg" width="48" height="48" alt="PyTorch" title="PyTorch" /></a>
-<a href="https://www.tensorflow.org/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/tensorflow.svg" width="48" height="48" alt="TensorFlow" title="TensorFlow" /></a>
+<a href="https://pytorch.org/"><img src="assets/tech/pytorch.svg" width="48" height="48" alt="PyTorch" title="PyTorch" /></a>
+<a href="https://www.tensorflow.org/"><img src="assets/tech/tensorflow.svg" width="48" height="48" alt="TensorFlow" title="TensorFlow" /></a>
 </td>
 </tr>
 <tr>
 <td><b>Charms</b><br><sub>Web</sub></td>
 <td>
-<a href="https://nodejs.org/en/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/nodedotjs.svg" width="48" height="48" alt="Node.js" title="Node.js" /></a>
-<a href="https://tailwindcss.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/tailwindcss.svg" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS" /></a>
+<a href="https://nodejs.org/en/"><img src="assets/tech/nodedotjs.svg" width="48" height="48" alt="Node.js" title="Node.js" /></a>
+<a href="https://tailwindcss.com/"><img src="assets/tech/tailwindcss.svg" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS" /></a>
 </td>
 </tr>
 <tr>
 <td><b>Vaults</b><br><sub>Databases</sub></td>
 <td>
-<a href="https://www.mongodb.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/mongodb.svg" width="48" height="48" alt="MongoDB" title="MongoDB" /></a>
-<a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/mysql.svg" width="48" height="48" alt="MySQL" title="MySQL" /></a>
-<a href="https://www.postgresql.org/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/postgresql.svg" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" /></a>
+<a href="https://www.mongodb.com/"><img src="assets/tech/mongodb.svg" width="48" height="48" alt="MongoDB" title="MongoDB" /></a>
+<a href="https://www.mysql.com/"><img src="assets/tech/mysql.svg" width="48" height="48" alt="MySQL" title="MySQL" /></a>
+<a href="https://www.postgresql.org/"><img src="assets/tech/postgresql.svg" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" /></a>
 </td>
 </tr>
 <tr>
 <td><b>Enchanted tools</b><br><sub>Tools &amp; Cloud</sub></td>
 <td>
-<a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/git.svg" width="48" height="48" alt="Git" title="Git" /></a>
-<a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/docker.svg" width="48" height="48" alt="Docker" title="Docker" /></a>
-<a href="https://cloud.google.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/googlecloud.svg" width="48" height="48" alt="Google Cloud" title="Google Cloud" /></a>
-<a href="https://www.linux.org"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/linux.svg" width="48" height="48" alt="Linux" title="Linux" /></a>
-<a href="https://code.visualstudio.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/visualstudiocode.svg" width="48" height="48" alt="VS Code" title="VS Code" /></a>
+<a href="https://git-scm.com/"><img src="assets/tech/git.svg" width="48" height="48" alt="Git" title="Git" /></a>
+<a href="https://www.docker.com/"><img src="assets/tech/docker.svg" width="48" height="48" alt="Docker" title="Docker" /></a>
+<a href="https://cloud.google.com/"><img src="assets/tech/googlecloud.svg" width="48" height="48" alt="Google Cloud" title="Google Cloud" /></a>
+<a href="https://www.linux.org"><img src="assets/tech/linux.svg" width="48" height="48" alt="Linux" title="Linux" /></a>
+<a href="https://code.visualstudio.com/"><img src="assets/tech/visualstudiocode.svg" width="48" height="48" alt="VS Code" title="VS Code" /></a>
 </td>
 </tr>
 </table>
