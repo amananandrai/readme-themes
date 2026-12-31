@@ -8,15 +8,15 @@ tagline: Learning something new every day.
 links:            # usernames only, except website and email
   # website: https://example.com
   # linkedin: your-name
-  # devto: your-name
-  # leetcode: your-name
+  devto: amananandrai
+  leetcode: aman_rai
   email: amananandrai@gmail.com
 
 about:            # these four keys get themed labels; you can add your own too
   learning: Rust and distributed systems
   collaborating: Open-source developer tools
   # looking_for: Feedback on my latest project
-  # contact: you@example.com
+  contact: amananandrai@gmail.com
 
 tech:             # find icon names at https://simpleicons.org
   Languages: [python, typescript, rust]
