@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/banner.svg" alt="Aman Anand Rai: ML, Gen AI, Agentic Systems" width="100%" />
+<img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/banner.svg" alt="Aman Anand Rai: ML, Gen AI, Agentic Systems" width="100%" />
 
-<img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/hero.gif" alt="GitHub cats as Doctor Doom, Captain America, Iron Man, Black Panther and Thor in a battle" width="720" />
+<img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/hero.gif" alt="GitHub cats as Doctor Doom, Captain America, Iron Man, Black Panther and Thor in a battle" width="720" />
 
 **Learning Machine Learning & Generative AI, one project at a time.**
 
@@ -13,9 +13,9 @@
 
 </div>
 
-<div align="center"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/pulse.svg" alt="" width="100%" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/pulse.svg" alt="" width="100%" /></div>
 
-## <img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/sections/about.svg" width="32" height="32" align="absmiddle" alt="" /> About me
+## <img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/sections/about.svg" width="32" height="32" align="absmiddle" alt="" /> About me
 
 |     |     |
 | --- | --- |
@@ -24,70 +24,70 @@
 | 🤔 **Looking for** | Help and recommendations on new Gen AI tools |
 | 📫 **Reach me** | [amananandrai@gmail.com](mailto:amananandrai@gmail.com) |
 
-<div align="center"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/pulse.svg" alt="" width="100%" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/pulse.svg" alt="" width="100%" /></div>
 
-## <img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/sections/tech.svg" width="32" height="32" align="absmiddle" alt="" /> Tech stack
+## <img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/sections/tech.svg" width="32" height="32" align="absmiddle" alt="" /> Tech stack
 
 <table>
   <tr>
     <td><b>Languages</b></td>
     <td>
-      <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/tech/python.svg" width="52" height="52" alt="Python" title="Python" /></a>
-      <a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/tech/typescript.svg" width="52" height="52" alt="TypeScript" title="TypeScript" /></a>
-      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/tech/javascript.svg" width="52" height="52" alt="JavaScript" title="JavaScript" /></a>
+      <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/python.svg" width="52" height="52" alt="Python" title="Python" /></a>
+      <a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/typescript.svg" width="52" height="52" alt="TypeScript" title="TypeScript" /></a>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/javascript.svg" width="52" height="52" alt="JavaScript" title="JavaScript" /></a>
     </td>
   </tr>
   <tr>
     <td><b>ML / AI</b></td>
     <td>
-      <a href="https://pytorch.org/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/tech/pytorch.svg" width="52" height="52" alt="PyTorch" title="PyTorch" /></a>
-      <a href="https://www.tensorflow.org/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/tech/tensorflow.svg" width="52" height="52" alt="TensorFlow" title="TensorFlow" /></a>
+      <a href="https://pytorch.org/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/pytorch.svg" width="52" height="52" alt="PyTorch" title="PyTorch" /></a>
+      <a href="https://www.tensorflow.org/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/tensorflow.svg" width="52" height="52" alt="TensorFlow" title="TensorFlow" /></a>
     </td>
   </tr>
   <tr>
     <td><b>Web</b></td>
     <td>
-      <a href="https://nodejs.org/en/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/tech/nodedotjs.svg" width="52" height="52" alt="Node.js" title="Node.js" /></a>
-      <a href="https://tailwindcss.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/tech/tailwindcss.svg" width="52" height="52" alt="Tailwind CSS" title="Tailwind CSS" /></a>
+      <a href="https://nodejs.org/en/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/nodedotjs.svg" width="52" height="52" alt="Node.js" title="Node.js" /></a>
+      <a href="https://tailwindcss.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/tailwindcss.svg" width="52" height="52" alt="Tailwind CSS" title="Tailwind CSS" /></a>
     </td>
   </tr>
   <tr>
     <td><b>Databases</b></td>
     <td>
-      <a href="https://www.mongodb.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/tech/mongodb.svg" width="52" height="52" alt="MongoDB" title="MongoDB" /></a>
-      <a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/tech/mysql.svg" width="52" height="52" alt="MySQL" title="MySQL" /></a>
-      <a href="https://www.postgresql.org/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/tech/postgresql.svg" width="52" height="52" alt="PostgreSQL" title="PostgreSQL" /></a>
+      <a href="https://www.mongodb.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/mongodb.svg" width="52" height="52" alt="MongoDB" title="MongoDB" /></a>
+      <a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/mysql.svg" width="52" height="52" alt="MySQL" title="MySQL" /></a>
+      <a href="https://www.postgresql.org/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/postgresql.svg" width="52" height="52" alt="PostgreSQL" title="PostgreSQL" /></a>
     </td>
   </tr>
   <tr>
     <td><b>Tools &amp; Cloud</b></td>
     <td>
-      <a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/tech/git.svg" width="52" height="52" alt="Git" title="Git" /></a>
-      <a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/tech/docker.svg" width="52" height="52" alt="Docker" title="Docker" /></a>
-      <a href="https://cloud.google.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/tech/googlecloud.svg" width="52" height="52" alt="Google Cloud" title="Google Cloud" /></a>
-      <a href="https://www.linux.org"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/tech/linux.svg" width="52" height="52" alt="Linux" title="Linux" /></a>
-      <a href="https://code.visualstudio.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/tech/visualstudiocode.svg" width="52" height="52" alt="VS Code" title="VS Code" /></a>
+      <a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/git.svg" width="52" height="52" alt="Git" title="Git" /></a>
+      <a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/docker.svg" width="52" height="52" alt="Docker" title="Docker" /></a>
+      <a href="https://cloud.google.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/googlecloud.svg" width="52" height="52" alt="Google Cloud" title="Google Cloud" /></a>
+      <a href="https://www.linux.org"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/linux.svg" width="52" height="52" alt="Linux" title="Linux" /></a>
+      <a href="https://code.visualstudio.com/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/tech/visualstudiocode.svg" width="52" height="52" alt="VS Code" title="VS Code" /></a>
     </td>
   </tr>
 </table>
 
-<div align="center"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/pulse.svg" alt="" width="100%" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/pulse.svg" alt="" width="100%" /></div>
 
-## <img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/sections/projects.svg" width="32" height="32" align="absmiddle" alt="" /> Featured projects
+## <img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/sections/projects.svg" width="32" height="32" align="absmiddle" alt="" /> Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://system-design-explainer.vercel.app/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/system-design-explainer.png" alt="System Design Explainer preview" width="100%" /></a>
+      <a href="https://system-design-explainer.vercel.app/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/system-design-explainer.png" alt="System Design Explainer preview" width="100%" /></a>
       <h3><a href="https://github.com/amananandrai/system-design-explainer">System Design Explainer</a> · <a href="https://system-design-explainer.vercel.app/">Live</a></h3>
       <p>Interactive explainer of how YouTube, Uber, Amazon and 30+ systems are built, with architectures switchable between AWS, GCP, Azure and open source.</p>
       <img src="https://badgen.net/github/stars/amananandrai/system-design-explainer?icon=github&color=green&labelColor=10190f" alt="Stars" />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
     </td>
     <td width="50%" valign="top">
-      <a href="https://monuments-of-india-nu.vercel.app"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/monuments-of-india.png" alt="Monuments of India preview" width="100%" /></a>
+      <a href="https://monuments-of-india-nu.vercel.app"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/monuments-of-india.png" alt="Monuments of India preview" width="100%" /></a>
       <h3><a href="https://github.com/amananandrai/monuments-of-india">Monuments of India</a> · <a href="https://monuments-of-india-nu.vercel.app">Live</a></h3>
-      <p>225 landmarks modelled in 3D, almost all at their real proportions. Pick one on the map or from the list, then drag to walk around it.</p>
+      <p>250 landmarks modelled in 3D, almost all at their real proportions. Pick one on the map or from the list, then drag to walk around it.</p>
       <img src="https://badgen.net/github/stars/amananandrai/monuments-of-india?icon=github&color=green&labelColor=10190f" alt="Stars" />
       <img src="https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="three.js" />
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
@@ -95,7 +95,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://document-editor-react-tiptap.vercel.app/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/document-editor.png" alt="Docuedit Pro preview" width="100%" /></a>
+      <a href="https://document-editor-react-tiptap.vercel.app/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/document-editor.png" alt="Docuedit Pro preview" width="100%" /></a>
       <h3><a href="https://github.com/amananandrai/document-editor-with-tiptap">Docuedit Pro</a> · <a href="https://document-editor-react-tiptap.vercel.app/">Live</a></h3>
       <p>A free browser-based document editor built around real pages: headers, footers, page numbers, equations and multilevel lists, with what you see matching the PDF.</p>
       <img src="https://badgen.net/github/stars/amananandrai/document-editor-with-tiptap?icon=github&color=green&labelColor=10190f" alt="Stars" />
@@ -103,7 +103,7 @@
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
     </td>
     <td width="50%" valign="top">
-      <a href="https://llm-explained-lovat.vercel.app/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/llm-explained.png" alt="LLM Explained preview" width="100%" /></a>
+      <a href="https://llm-explained-lovat.vercel.app/"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/llm-explained.png" alt="LLM Explained preview" width="100%" /></a>
       <h3><a href="https://github.com/amananandrai/llm-explained">LLM Explained</a> · <a href="https://llm-explained-lovat.vercel.app/">Live</a></h3>
       <p>See how a language model works, one picture at a time: 42 interactive modules across 7 parts, from the maths primer to attention and production agents.</p>
       <img src="https://badgen.net/github/stars/amananandrai/llm-explained?icon=github&color=green&labelColor=10190f" alt="Stars" />
@@ -114,25 +114,25 @@
 
 ➡️ [See all repositories](https://github.com/amananandrai?tab=repositories)
 
-<div align="center"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/pulse.svg" alt="" width="100%" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/pulse.svg" alt="" width="100%" /></div>
 
-## <img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/sections/writing.svg" width="32" height="32" align="absmiddle" alt="" /> Latest writing
+## <img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/sections/writing.svg" width="32" height="32" align="absmiddle" alt="" /> Latest writing
 
 I write about ML and AI on [DEV](https://dev.to/amananandrai):
 
 <!-- BLOG-POST-LIST:START -->
-- [NeurIPS 2026: 10 Papers Worth Your Time (and What the Conference Was Really About)](https://dev.to/amananandrai/neurips-2026-10-papers-worth-your-time-and-what-the-conference-was-really-about-3mmk)
-- [From Self-Sustaining Agents to "Binge Building": Are We Entering Software’s Avatar Era?](https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci)
-- [Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every Monument](https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c)
-- [Pip the Robot Who Forgot Everything: A Storybook Guide to AI Agent Memory](https://dev.to/amananandrai/pip-the-robot-who-forgot-everything-a-storybook-guide-to-ai-agent-memory-10cp)
-- [2027 is almost here: which AI developments are you most excited (or worried) about?](https://dev.to/amananandrai/2027-is-almost-here-which-ai-developments-are-you-most-excited-or-worried-about-2303)
+- [Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions](https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl)
+- [Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree](https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g)
+- [Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots](https://dev.to/amananandrai/software-factories-explained-from-hitachi-in-1969-to-grok-bot-and-dots-22c8)
+- [5 Open-Source Alternatives to OpenAI Skydive, and What Each One Is Good At](https://dev.to/amananandrai/5-open-source-alternatives-to-openai-skydive-and-what-each-one-is-good-at-1gnh)
+- [AI in 2027: Efficiency, Guardrails, and the Post-Chatbot Era](https://dev.to/amananandrai/ai-in-2027-efficiency-guardrails-and-the-post-chatbot-era-4l19)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [More articles on my DEV profile](https://dev.to/amananandrai)
 
-<div align="center"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/pulse.svg" alt="" width="100%" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/pulse.svg" alt="" width="100%" /></div>
 
-## <img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/sections/stats.svg" width="32" height="32" align="absmiddle" alt="" /> Stats
+## <img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/sections/stats.svg" width="32" height="32" align="absmiddle" alt="" /> Stats
 
 <div align="center">
 
@@ -145,7 +145,7 @@ I write about ML and AI on [DEV](https://dev.to/amananandrai):
 
 </div>
 
-### <img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/sections/coding.svg" width="32" height="32" align="absmiddle" alt="" /> Competitive coding
+### <img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/sections/coding.svg" width="32" height="32" align="absmiddle" alt="" /> Competitive coding
 
 <div align="center">
 
@@ -157,7 +157,7 @@ I write about ML and AI on [DEV](https://dev.to/amananandrai):
 
 </div>
 
-### <img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/sections/community.svg" width="32" height="32" align="absmiddle" alt="" /> Q&amp;A communities
+### <img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/sections/community.svg" width="32" height="32" align="absmiddle" alt="" /> Q&amp;A communities
 
 <div align="center">
 
@@ -169,9 +169,9 @@ I write about ML and AI on [DEV](https://dev.to/amananandrai):
 
 </div>
 
-<div align="center"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/pulse.svg" alt="" width="100%" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/pulse.svg" alt="" width="100%" /></div>
 
-## <img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/sections/badges.svg" width="32" height="32" align="absmiddle" alt="" /> Holopin badges
+## <img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/sections/badges.svg" width="32" height="32" align="absmiddle" alt="" /> Holopin badges
 
 <div align="center">
 
@@ -179,4 +179,4 @@ I write about ML and AI on [DEV](https://dev.to/amananandrai):
 
 </div>
 
-<div align="center"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/420cef78c28f1e8ddf9d9699a7983ce2ada75d4d/assets/footer.svg" alt="Thanks for visiting. Let's build something." width="100%" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/amananandrai/amananandrai/053c4a0884bc7af4b3fcc5617e4e9ee19fd4df18/assets/footer.svg" alt="Thanks for visiting. Let's build something." width="100%" /></div>
