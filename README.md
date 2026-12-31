@@ -11,9 +11,22 @@ A collection of GitHub profile README themes. Each theme lives in its own folder
 
 ## Use a theme
 
-### Automatic (Arcane Academy)
+There are two ways to use a theme. Both give you the same look, so pick whichever suits you.
 
-You write your details in one file and a GitHub Action builds the README, banner and icons for you.
+| | Static | Automatic |
+| --- | --- | --- |
+| How it works | Copy the files and edit the README yourself | Fill in one settings file and a GitHub Action builds the rest |
+| Themes | All | Arcane Academy |
+| Your name in the banner | Edit the banner image yourself | Added for you |
+| Best for | Full control over every line | Quick setup and easy updates |
+
+### Option 1: Static
+
+1. Open the theme's folder and copy its `README.md`, plus its `assets/` folder if it has one.
+2. Paste them into the repository named after your username (for example `your-username/your-username`). GitHub shows that README on your profile.
+3. Replace the name, links, projects and stats with your own.
+
+### Option 2: Automatic
 
 1. Create a repository named after your username (for example `your-username/your-username`), if you don't have one.
 2. Copy the contents of [`starter/`](starter) into it, including the `.github` folder.
@@ -26,12 +39,6 @@ To change anything afterwards, edit `profile.yml`. The README is rebuilt on ever
 - **Tech icons:** use any name from [Simple Icons](https://simpleicons.org). If there is no logo, you get a tile with the first letters. To set the label or link yourself, write `{icon: go, name: Golang, url: https://go.dev}`.
 - **Banner name:** the lettering covers Latin alphabets. For a name in another script, set `banner_name` to a Latin spelling.
 - **Stats cards:** these need your own copy of [github-readme-stats](https://github.com/anuraghazra/github-readme-stats). Without one, the cards are left out.
-
-### By hand (any theme)
-
-1. Open the theme's folder and copy its `README.md`, plus its `assets/` folder if it has one.
-2. Paste them into your `your-username/your-username` repository.
-3. Replace the name, links, projects and stats with your own.
 
 ## Working on the generator
 

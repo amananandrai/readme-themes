@@ -20,3 +20,8 @@ jobs:
           if grep -rl "<text" assets/theme/tech; then echo "A logo is missing"; exit 1; fi
       - name: Run the tests
         run: python -m unittest discover -s tests -v
+      - name: Build the full example with live DEV posts
+        run: |
+          mkdir -p /tmp/full && cp -r themes/arcane-academy/assets /tmp/full/assets && cp examples/full.yml /tmp/full/profile.yml
+          python build.py --root /tmp/full
+          grep -A6 "BLOG-POST-LIST:START" /tmp/full/README.md
