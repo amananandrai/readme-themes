@@ -49,3 +49,11 @@ python -m unittest discover -s tests
 ```
 
 A theme supports automatic builds when it has a `template/` folder: `theme.yml` (colours, fonts, themed wording), `README.md.j2` (layout), and the `banner.svg`, `icon.svg`, `divider.svg` and `footer.svg` artwork.
+
+## License
+
+Released under the [MIT License](LICENSE). Some included material isn't covered by it:
+
+- **Fonts:** Cinzel and EB Garamond are under the SIL Open Font License. Their license files are in the theme's `template/fonts/` folder.
+- **Technology logos:** these are trademarks of their owners.
+- **Doomsday hero image:** the characters it depicts belong to their owners. Replace it with your own artwork if you reuse the theme.
