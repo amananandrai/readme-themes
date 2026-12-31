@@ -8,7 +8,7 @@
 
 <a href="https://github.com/amananandrai"><img src="https://img.shields.io/github/followers/amananandrai?logo=github&style=for-the-badge&color=4cff2a&labelColor=10190f" alt="GitHub followers" /></a>
 <a href="https://dev.to/amananandrai"><img src="https://img.shields.io/badge/DEV.to-%40amananandrai-1f4aa8?logo=dev.to&logoColor=white&style=for-the-badge&labelColor=10190f" alt="DEV.to" /></a>
-<a href="https://leetcode.com/aman_rai/"><img src="https://img.shields.io/badge/LeetCode-aman__rai-d3202f?logo=leetcode&logoColor=white&style=for-the-badge&labelColor=90f" alt="LeetCode" /></a>
+<a href="https://leetcode.com/aman_rai/"><img src="https://img.shields.io/badge/LeetCode-aman__rai-d3202f?logo=leetcode&logoColor=white&style=for-the-badge&labelColor=10190f" alt="LeetCode" /></a>
 <a href="mailto:amananandrai@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-f2b632?logo=gmail&logoColor=black&style=for-the-badge&labelColor=10190f" alt="Email" /></a>
 
 </div>
