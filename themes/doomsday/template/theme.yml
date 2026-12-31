@@ -1,0 +1,26 @@
+# Design settings for this theme. People using the theme never edit this file.
+name: Doomsday
+colors: {accent: 4cff2a, accent2: 1f4aa8, red: d3202f, gold: f2b632, orange: ff9a3c, text: cfe3ff, background: 10190f, card: 0b1020, icon: f2b632, border: 2a1250}
+
+banner:
+  label: "{name}: {subtitle}"
+  title: {fonts: [orbitron-latin-800-normal.woff2, jetbrains-mono-latin-800-normal.woff2, jetbrains-mono-latin-ext-800-normal.woff2], size: 42, min_size: 20, max_width: 690, x: 440, y: 104, tracking: 5, uppercase: true}
+  subtitle:
+    fonts: [jetbrains-mono-latin-500-normal.woff2, jetbrains-mono-latin-ext-500-normal.woff2]
+    items: {size: 15, min_size: 10, max_width: 690, y: 138, tracking: 4, separator: " / ", uppercase: true}
+    x: 440
+
+# This theme shows group names as written.
+tech_names: {}
+# One [light, mid, dark] set per row, repeating if there are more rows. The neon icons use only mid.
+tech_palettes:
+  - ["#eaffe0", "#4cff2a", "#1f7a12"]
+  - ["#ffe9b0", "#f2b632", "#8a6212"]
+  - ["#cfe3ff", "#5aa0ff", "#1f4aa8"]
+  - ["#ffc9cb", "#ff5a5f", "#8f1d27"]
+  - ["#e6d6ff", "#b58cff", "#5b3a9e"]
+about_labels:
+  learning: "🌱 **Learning**"
+  collaborating: "👯 **Collaborating on**"
+  looking_for: "🤔 **Looking for**"
+  contact: "📫 **Reach me**"

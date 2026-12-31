@@ -4,6 +4,10 @@
 
 <img src="{{ assets }}/banner.svg" alt="{{ banner_label }}" width="100%" />
 
+{% if hero %}
+<img src="{{ hero.image }}" alt="{{ hero.alt }}" width="720" />
+
+{% endif %}
 {% if p.tagline %}
 *{{ p.tagline }}*
 

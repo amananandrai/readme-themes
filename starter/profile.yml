@@ -1,8 +1,9 @@
 # Your profile. Only "name" is required: delete any section you don't want.
-theme: arcane-academy
+theme: arcane-academy     # or: doomsday
 name: Your Name
 subtitle: [Web Development, Open Source]      # shown under your name
 tagline: Learning something new every day.
+# hero: {image: images/hero.gif, alt: What it shows}     # a picture or GIF below the banner
 
 links:            # usernames only, except website and email
   # website: https://example.com

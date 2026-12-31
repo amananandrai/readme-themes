@@ -28,17 +28,26 @@ class Build(unittest.TestCase):
         for svg in (self.root / b.ASSETS).rglob("*.svg"):
             ET.parse(svg)
 
-    def test_full_example(self):
+    def test_full_example_in_every_theme(self):
         shutil.copytree(ROOT / "themes/arcane-academy/assets", self.root / "assets")
-        r = self.run_with((ROOT / "examples/full.yml").read_text("utf-8"))
-        self.check_files(r)
-        for s in ("The apprentice", "Spellbook", "Enchanted creations", "Latest scrolls", "crystal ball", "Council", "trinkets"):
-            self.assertIn(s, r)
+        example = (ROOT / "examples/full.yml").read_text("utf-8")
+        for theme in b.themes():
+            with self.subTest(theme):
+                r = self.run_with(example.replace("theme: arcane-academy", f"theme: {theme}") + "hero: {image: assets/llm-explained.png, alt: Hero}\n")
+                self.check_files(r)
+                self.assertEqual(r.count("\n## "), 6)
+                self.assertEqual(r.count("\n### "), 2)
+                self.assertIn('alt="Hero"', r)
 
     def test_name_only_hides_empty_sections(self):
-        r = self.run_with("name: Jo\nusername: jo\n")
-        self.check_files(r)
-        self.assertNotIn("## ", r)
+        for theme in b.themes():
+            with self.subTest(theme):
+                r = self.run_with(f"name: Jo\nusername: jo\ntheme: {theme}\n")
+                self.check_files(r)
+                self.assertNotIn("## ", r)
+
+    def test_both_themes_are_available(self):
+        self.assertEqual(b.themes(), ["arcane-academy", "doomsday"])
 
     def test_rebuild_is_stable_and_backs_up_once(self):
         (self.root / "README.md").write_text("mine", "utf-8")
@@ -54,12 +63,14 @@ class Build(unittest.TestCase):
         self.check_files(r)
 
     def test_accents_and_long_names(self):
-        self.run_with("name: Željko Ångström-Fernández de la Vega y Montenegro\nusername: jo\n")
+        for theme in b.themes():
+            with self.subTest(theme):
+                self.run_with(f"name: Željko Ångström-Fernández de la Vega y Montenegro\nusername: jo\ntheme: {theme}\nsubtitle: [Žižkov, Łódź]\n")
 
     def test_clear_errors(self):
         for text in ("username: jo", "name: A\nusername: jo\ntheme: nope", "name: अमन\nusername: jo",
                      "name: A\nusername: jo\nprojects: [{name: X, repo: a/b, image: missing.png}]",
-                     "name: A\nusername: jo\nlinks: {website: 'javascript:alert(1)'}", "name: [", "name: A\nusername: jo\ntech: [python]"):
+                     "name: A\nusername: jo\nlinks: {website: 'javascript:alert(1)'}", "name: A\nusername: jo\nhero: missing.gif", "name: [", "name: A\nusername: jo\ntech: [python]"):
             with self.subTest(text), self.assertRaises(b.ConfigError):
                 self.run_with(text)
             self.assertFalse((self.root / "README.md").exists())
