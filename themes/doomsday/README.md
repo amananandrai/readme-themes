@@ -85,10 +85,10 @@
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
     </td>
     <td width="50%" valign="top">
-      <a href="https://monuments-of-india-nu.vercel.app"><img src="assets/monuments-of-india.png" alt="Monuments of India preview" width="100%" /></a>
-      <h3><a href="https://github.com/amananandrai/monuments-of-india">Monuments of India</a> · <a href="https://monuments-of-india-nu.vercel.app">Live</a></h3>
-      <p>250 landmarks modelled in 3D, almost all at their real proportions. Pick one on the map or from the list, then drag to walk around it.</p>
-      <img src="https://badgen.net/github/stars/amananandrai/monuments-of-india?icon=github&color=green&labelColor=10190f" alt="Stars" />
+      <a href="https://indian-monuments-delta.vercel.app"><img src="assets/indian-monuments.jpg" alt="Indian Monuments preview" width="100%" /></a>
+      <h3><a href="https://github.com/amananandrai/indian-monuments">Indian Monuments</a> · <a href="https://indian-monuments-delta.vercel.app">Live</a></h3>
+      <p>Twenty-five Indian landmarks in interactive 3D, made entirely in code with three.js. Walk round each one, move the sun and name its parts.</p>
+      <img src="https://badgen.net/github/stars/amananandrai/indian-monuments?icon=github&color=green&labelColor=10190f" alt="Stars" />
       <img src="https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="three.js" />
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
     </td>
